@@ -1,0 +1,8 @@
+# Services
+services:
+
+  # Nginx Service
+ nginx:
+  build: requirements/nginx
+  ports:
+      - 80:80
